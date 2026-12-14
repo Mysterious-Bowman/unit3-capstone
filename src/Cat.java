@@ -6,6 +6,7 @@ public class Cat {
    private int age;
    private String coloring;
    private boolean perfersWetfood;
+   private double weight;
    private FavoriteToy favoriteToy;
    
    
