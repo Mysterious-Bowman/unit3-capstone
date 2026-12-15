@@ -17,4 +17,6 @@ public class FavoriteToy {
       this.cost = cost;
       this.daysItLasts = daysItLasts;
    }
+   
+   public String toString() {return appearance + " which costs " + cost + "$";}
 }

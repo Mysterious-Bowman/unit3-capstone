@@ -17,6 +17,7 @@ public class Cat {
       perfersWetFood = false;
       weight = 0.1;
       favoriteToy = new FavoriteToy();
+      numCats++;
    }
    
    public Cat(String name, int age, double weight) {
@@ -26,16 +27,21 @@ public class Cat {
       perfersWetFood = false;
       this.weight = weight;
       favoriteToy = new FavoriteToy();
+      numCats++;
    }
    
-   public Cat(String name, int age, String coloring, boolean perfersWetFood, double weight, FavoriteToy favoriteToy) {
+   public Cat(String name, int age, String coloring, boolean perfersWetFood, double weight, String appearance, double cost, int daysItLasts) {
       this.name = name;
       this.age = age;
       this.coloring = coloring;
       this.perfersWetFood = perfersWetFood;
       this.weight = weight;
-      this.favoriteToy = favoriteToy;
+      this.favoriteToy = new FavoriteToy(appearance,cost,daysItLasts);
+      numCats++;
    }
+   
+   
+   public String toString() {return "A cat named " + name + " who is " + age + " and who favorite toy is a " + favoriteToy.toString();}
    
    public String getName() {return name;}
    public int getAge() {return age;}
