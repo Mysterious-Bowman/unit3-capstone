@@ -11,7 +11,7 @@ public class Cat {
    
    
    public Cat() {
-      name = "A";
+      name = "fluff";
       age = 1;
       coloring = "grey";
       perfersWetFood = false;
