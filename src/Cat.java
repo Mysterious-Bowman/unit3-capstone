@@ -30,13 +30,13 @@ public class Cat {
       numCats++;
    }
    
-   public Cat(String name, int age, String coloring, boolean perfersWetFood, double weight, String appearance, double cost, int daysItLasts) {
+   public Cat(String name, int age, String coloring, boolean perfersWetFood, double weight, FavoriteToy favoriteToy) {
       this.name = name;
       this.age = age;
       this.coloring = coloring;
       this.perfersWetFood = perfersWetFood;
       this.weight = weight;
-      this.favoriteToy = new FavoriteToy(appearance,cost,daysItLasts);
+      this.favoriteToy = favoriteToy;
       numCats++;
    }
    
